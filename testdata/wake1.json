@@ -1,0 +1,76 @@
+{
+  "events": [
+    {
+      "source": "sample",
+      "id": "e1",
+      "time": "2026-01-01T00:00:00Z",
+      "conversation": "dm-one",
+      "correlation": "r1",
+      "kind": "request",
+      "origin": "live",
+      "data": {
+        "text": "please review r1"
+      }
+    },
+    {
+      "source": "sample",
+      "id": "e2",
+      "time": "2026-01-01T00:00:00Z",
+      "conversation": "dm-one",
+      "correlation": "r1",
+      "kind": "request",
+      "origin": "echo",
+      "data": {
+        "text": "示例 <&>\n\"确认\""
+      }
+    }
+  ],
+  "online": [
+    {
+      "v": 1,
+      "op": "watch",
+      "binding": "alpha"
+    },
+    {
+      "v": 1,
+      "op": "cut",
+      "binding": "alpha",
+      "epoch": "0123456789abcdef0123456789abcdef",
+      "end": 0,
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "op": "wake",
+      "v": 1,
+      "tag": "1"
+    },
+    {
+      "v": 1,
+      "op": "head",
+      "binding": "alpha"
+    },
+    {
+      "v": 1,
+      "op": "cut",
+      "binding": "alpha",
+      "epoch": "0123456789abcdef0123456789abcdef",
+      "end": 1,
+      "digest": "8345a3372b36d2f2ab1ac3e2340960ecf3bd4d0a79007d724c3c12ce495649fb"
+    }
+  ],
+  "reconnect": [
+    {
+      "v": 1,
+      "op": "watch",
+      "binding": "alpha"
+    },
+    {
+      "v": 1,
+      "op": "cut",
+      "binding": "alpha",
+      "epoch": "0123456789abcdef0123456789abcdef",
+      "end": 2,
+      "digest": "8cebdbd145be9330bf189a4f7806c7f541611615cedad9acde9aa8f7801cf50b"
+    }
+  ]
+}
